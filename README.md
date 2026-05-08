@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Northwave Studio — Marketing site
 
-## Getting Started
+A Next.js 16 / React 19 marketing site for an engineering studio. Tailwind v4 + Framer Motion + Lucide.
 
-First, run the development server:
+## Stack
+
+- **Next.js (App Router)** + TypeScript
+- **Tailwind CSS v4** (zero-config with `@import "tailwindcss"`)
+- **Framer Motion** for hero, card, scroll, timeline and page animations
+- **Lucide** for icons
+- **Google Sheets** as the contact form storage (via a small Apps Script webhook)
+
+## Run locally
 
 ```bash
+npm install
+cp .env.example .env.local      # then fill in your Sheets webhook URL
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `/` — Hero, services, process, about, work, testimonials, CTA, contact
+- `/about` — Long-form about
+- `/contact` — Standalone contact form
 
-## Learn More
+## Contact form → Google Sheets
 
-To learn more about Next.js, take a look at the following resources:
+The `/api/contact` route validates the submission and `POST`s a JSON record to the URL set in `GOOGLE_SHEET_WEBHOOK_URL`. We use a Google Apps Script Web App for this — it's the simplest way to get rows into a Sheet without service accounts or OAuth.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Create a Google Sheet. Add a tab named **Contacts**.
+2. **Extensions → Apps Script** and paste in [`google-apps-script.example.gs`](./google-apps-script.example.gs).
+3. Replace `SHEET_ID` with your sheet's ID (the long string in its URL).
+4. **Deploy → New deployment → Web app**:
+   - Execute as: **Me**
+   - Who has access: **Anyone (with the link)**
+5. Copy the deployment URL into `.env.local`:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+   ```bash
+   GOOGLE_SHEET_WEBHOOK_URL="https://script.google.com/macros/s/.../exec"
+   ```
 
-## Deploy on Vercel
+Submissions land as new rows in the **Contacts** tab. No webhook configured? The API route logs to the server console so dev still works.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Animations
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Hero headline reveals line-by-line via clip masks
+- Floating service cards with staggered entrance + idle drift
+- Scroll-driven progress line on the process timeline
+- Scroll-parallax on the work grid
+- Marquee on the social-proof strip
+- Animated aurora blobs in hero, contact and CTA sections
+- Navbar morphs from full-width to a pill on scroll
+
+All animations respect `prefers-reduced-motion`.
+
+## Deploy
+
+Vercel:
+
+```bash
+vercel --prod
+```
+
+Set `GOOGLE_SHEET_WEBHOOK_URL` as an environment variable in your Vercel project.
+# saas_landing
