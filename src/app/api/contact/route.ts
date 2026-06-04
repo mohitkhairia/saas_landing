@@ -59,37 +59,58 @@ export async function POST(req: Request) {
     referer: req.headers.get("referer") || "",
   };
 
-  const sheetUrl = process.env.GOOGLE_SHEET_WEBHOOK_URL;
+  const serviceId = process.env.EMAILJS_SERVICE_ID;
+  const templateId = process.env.EMAILJS_TEMPLATE_ID;
+  const publicKey = process.env.EMAILJS_PUBLIC_KEY;
+  const privateKey = process.env.EMAILJS_PRIVATE_KEY;
 
-  if (!sheetUrl) {
-    // No webhook configured — log in dev so the form still works locally.
+  if (!serviceId || !templateId || !publicKey || !privateKey) {
+    // EmailJS not configured — log in dev so the form still works locally.
     console.warn(
-      "[contact] GOOGLE_SHEET_WEBHOOK_URL not set. Logging submission instead.",
+      "[contact] EmailJS env vars not set. Logging submission instead.",
       record
     );
-    return NextResponse.json({ ok: true, stored: false });
+    return NextResponse.json({ ok: true, sent: false });
   }
 
+  // Variables exposed to the EmailJS template (use {{name}}, {{email}}, etc.).
+  const template_params = {
+    name: record.name,
+    email: record.email,
+    company: record.company || "—",
+    budget: record.budget || "—",
+    timeline: record.timeline || "—",
+    services: record.services || "—",
+    message: record.message,
+    submitted_at: record.timestamp,
+  };
+
   try {
-    const res = await fetch(sheetUrl, {
+    const res = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(record),
+      body: JSON.stringify({
+        service_id: serviceId,
+        template_id: templateId,
+        user_id: publicKey,
+        accessToken: privateKey, // required for server-side (non-browser) calls
+        template_params,
+      }),
       cache: "no-store",
     });
     if (!res.ok) {
       const text = await res.text().catch(() => "");
-      console.error("[contact] Sheet webhook error", res.status, text);
+      console.error("[contact] EmailJS error", res.status, text);
       return NextResponse.json(
-        { error: "Could not save your message. Try again shortly." },
+        { error: "Could not send your message. Try again shortly." },
         { status: 502 }
       );
     }
-    return NextResponse.json({ ok: true, stored: true });
+    return NextResponse.json({ ok: true, sent: true });
   } catch (err) {
-    console.error("[contact] Sheet webhook fetch failed", err);
+    console.error("[contact] EmailJS request failed", err);
     return NextResponse.json(
-      { error: "Network issue saving your message. Please retry." },
+      { error: "Network issue sending your message. Please retry." },
       { status: 502 }
     );
   }

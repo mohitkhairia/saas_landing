@@ -20,7 +20,7 @@ const SERVICES = [
     body:
       "Production-grade Next.js, React, Node, Python and Go services. Type-safe end-to-end, observable, scalable.",
     tags: ["Next.js", "TypeScript", "PostgreSQL", "tRPC"],
-    accent: "from-violet-500 to-fuchsia-500",
+    accent: "from-slate-700 to-slate-900",
   },
   {
     icon: Server,
@@ -28,7 +28,7 @@ const SERVICES = [
     body:
       "Schema-first APIs, event-driven systems, search and data pipelines built to handle real load.",
     tags: ["GraphQL", "gRPC", "Kafka", "Redis"],
-    accent: "from-sky-500 to-indigo-500",
+    accent: "from-gray-700 to-gray-900",
   },
   {
     icon: Brain,
@@ -36,7 +36,7 @@ const SERVICES = [
     body:
       "Agentic systems with tool use, voice, vision and multimodal reasoning — wired to your data and workflows.",
     tags: ["Claude", "OpenAI", "MCP", "LangGraph"],
-    accent: "from-emerald-500 to-teal-500",
+    accent: "from-zinc-700 to-zinc-900",
   },
   {
     icon: Sparkles,
@@ -44,7 +44,7 @@ const SERVICES = [
     body:
       "Retrieval systems that actually retrieve. Embedding strategy, reranking, evals and continuous improvement.",
     tags: ["pgvector", "Pinecone", "BM25", "Evals"],
-    accent: "from-amber-500 to-orange-500",
+    accent: "from-neutral-700 to-neutral-900",
   },
   {
     icon: Brain,
@@ -52,7 +52,7 @@ const SERVICES = [
     body:
       "Custom model training, fine-tunes, distillation and inference optimization for your domain.",
     tags: ["LoRA", "PEFT", "vLLM", "Triton"],
-    accent: "from-rose-500 to-pink-500",
+    accent: "from-stone-700 to-stone-900",
   },
   {
     icon: Smartphone,
@@ -60,7 +60,7 @@ const SERVICES = [
     body:
       "Native iOS, Android and React Native apps that feel native and ship through the stores cleanly.",
     tags: ["Swift", "Kotlin", "Expo", "React Native"],
-    accent: "from-cyan-500 to-blue-500",
+    accent: "from-slate-600 to-slate-800",
   },
   {
     icon: MonitorSmartphone,
@@ -68,7 +68,7 @@ const SERVICES = [
     body:
       "Cross-platform desktop apps with Electron, Tauri or native Swift/C++ for performance-critical work.",
     tags: ["Tauri", "Electron", "Swift", "Rust"],
-    accent: "from-fuchsia-500 to-purple-500",
+    accent: "from-gray-600 to-gray-800",
   },
   {
     icon: Puzzle,
@@ -76,7 +76,7 @@ const SERVICES = [
     body:
       "Chrome, Firefox and Safari extensions with secure messaging, content scripts and storefront submission.",
     tags: ["MV3", "WebExtensions", "Vite", "Safari"],
-    accent: "from-lime-500 to-emerald-500",
+    accent: "from-zinc-600 to-zinc-800",
   },
   {
     icon: Cloud,
@@ -84,7 +84,7 @@ const SERVICES = [
     body:
       "Cloud, Kubernetes, IaC and CI/CD pipelines that make every push a calm, observable deploy.",
     tags: ["AWS", "GCP", "Terraform", "K8s"],
-    accent: "from-indigo-500 to-violet-500",
+    accent: "from-neutral-600 to-neutral-800",
   },
   {
     icon: Wrench,
@@ -92,7 +92,7 @@ const SERVICES = [
     body:
       "Inherit existing codebases, modernize them, add features and run them with SLOs you can trust.",
     tags: ["Audits", "Refactors", "On-call", "SLOs"],
-    accent: "from-slate-500 to-zinc-500",
+    accent: "from-stone-600 to-stone-800",
   },
 ];
 

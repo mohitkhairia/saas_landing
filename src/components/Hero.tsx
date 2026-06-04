@@ -59,9 +59,9 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.55 }}
             className="mt-6 max-w-xl text-base sm:text-lg text-foreground/70 leading-relaxed"
           >
-            A senior engineering studio building full-stack products, AI agents,
-            RAG systems, mobile apps, desktop tools and the DevOps that ships
-            them — for teams that ship enterprise software.
+            Ashara Technowave — a senior engineering studio building full-stack
+            products, AI agents, RAG systems, mobile apps, data analytics
+            platforms and the infrastructure that ships them.
           </motion.p>
 
           <motion.div
@@ -147,9 +147,9 @@ function SplitLine({
 function Aurora() {
   return (
     <>
-      <div className="absolute -top-20 -left-20 size-[420px] rounded-full bg-[#a78bfa]/40 blur-3xl animate-blob" />
-      <div className="absolute top-40 -right-24 size-[460px] rounded-full bg-[#f472b6]/30 blur-3xl animate-blob [animation-delay:-4s]" />
-      <div className="absolute bottom-0 left-1/3 size-[420px] rounded-full bg-[#60a5fa]/30 blur-3xl animate-blob [animation-delay:-8s]" />
+      <div className="absolute -top-20 -left-20 size-[420px] rounded-full bg-slate-400/25 blur-3xl animate-blob" />
+      <div className="absolute top-40 -right-24 size-[460px] rounded-full bg-slate-300/20 blur-3xl animate-blob [animation-delay:-4s]" />
+      <div className="absolute bottom-0 left-1/3 size-[420px] rounded-full bg-gray-400/20 blur-3xl animate-blob [animation-delay:-8s]" />
     </>
   );
 }
@@ -162,7 +162,7 @@ function HeroVisual({ reduce }: { reduce: boolean }) {
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.8 }}
-        className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 size-[300px] sm:size-[360px] rounded-full bg-gradient-to-br from-white to-surface-2 border border-border shadow-[0_30px_80px_-30px_rgba(91,72,245,0.3)] flex items-center justify-center"
+        className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 size-[300px] sm:size-[360px] rounded-full bg-gradient-to-br from-white to-surface-2 border border-border shadow-[0_30px_80px_-30px_rgba(15,23,42,0.2)] flex items-center justify-center"
       >
         <div className="absolute inset-4 rounded-full border border-dashed border-foreground/10" />
         <div className="absolute inset-10 rounded-full border border-dashed border-foreground/10" />
@@ -176,12 +176,16 @@ function HeroVisual({ reduce }: { reduce: boolean }) {
             <span
               key={i}
               style={{ transform: `rotate(${deg}deg) translateY(-150px)` }}
-              className="absolute left-1/2 top-1/2 -ml-1 -mt-1 size-2 rounded-full bg-accent/70 sm:translate-y-0"
+              className="absolute left-1/2 top-1/2 -ml-1 -mt-1 size-2 rounded-full bg-slate-600/70 sm:translate-y-0"
             />
           ))}
         </motion.div>
-        <div className="relative size-24 rounded-3xl bg-gradient-to-br from-[#7a6bff] to-[#c084fc] shadow-[inset_0_1px_0_rgba(255,255,255,0.4),0_20px_40px_-12px_rgba(122,107,255,0.6)] flex items-center justify-center text-white">
-          <Sparkles className="size-10" />
+        <div className="relative size-24 rounded-3xl bg-gradient-to-br from-[#1a1a2e] to-[#16213e] shadow-[inset_0_1px_0_rgba(255,255,255,0.2),0_20px_40px_-12px_rgba(26,26,46,0.6)] flex items-center justify-center text-white">
+          <svg viewBox="0 0 24 24" className="size-10" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+            <path d="M12 8a4 4 0 1 0 4 4" />
+            <path d="M12 4a8 8 0 1 0 8 8" />
+            <path d="M16 12a4 4 0 0 0-4-4" opacity="0.7" />
+          </svg>
           <span className="absolute -inset-2 rounded-[28px] glow-ring -z-10 animate-spin-slow" />
         </div>
       </motion.div>
@@ -295,7 +299,7 @@ function CardAgent() {
   return (
     <div className="w-60 rounded-2xl bg-white p-3 shadow-[0_24px_48px_-16px_rgba(15,23,42,0.18)] border border-border">
       <div className="flex items-center gap-2">
-        <div className="size-8 rounded-xl bg-gradient-to-br from-violet-500 to-pink-500 grid place-items-center text-white">
+        <div className="size-8 rounded-xl bg-gradient-to-br from-slate-700 to-slate-900 grid place-items-center text-white">
           <Cpu className="size-4" />
         </div>
         <div>
@@ -307,13 +311,13 @@ function CardAgent() {
         {Array.from({ length: 9 }).map((_, i) => (
           <span
             key={i}
-            className="h-2 rounded-full bg-accent/15 relative overflow-hidden"
+            className="h-2 rounded-full bg-slate-200 relative overflow-hidden"
           >
             <motion.span
               initial={{ width: 0 }}
               animate={{ width: `${20 + ((i * 13) % 80)}%` }}
               transition={{ duration: 0.8, delay: 0.6 + i * 0.05 }}
-              className="absolute inset-y-0 left-0 bg-gradient-to-r from-violet-500 to-pink-500 rounded-full"
+              className="absolute inset-y-0 left-0 bg-gradient-to-r from-slate-700 to-slate-900 rounded-full"
             />
           </span>
         ))}
@@ -354,21 +358,21 @@ function CardReview() {
   return (
     <div className="w-60 rounded-2xl bg-white p-3 shadow-[0_24px_48px_-16px_rgba(15,23,42,0.18)] border border-border">
       <div className="flex items-center gap-2">
-        <div className="size-8 rounded-full bg-gradient-to-br from-amber-300 to-rose-400 grid place-items-center text-white">
+        <div className="size-8 rounded-full bg-gradient-to-br from-slate-600 to-slate-800 grid place-items-center text-white">
           <Star className="size-4 fill-white" />
         </div>
         <div>
-          <p className="text-xs font-semibold">Anika · CTO @ Lumen</p>
-          <div className="flex gap-0.5 text-amber-500">
+          <p className="text-xs font-semibold">Mohit · Principal Engineer</p>
+          <div className="flex gap-0.5 text-slate-700">
             {Array.from({ length: 5 }).map((_, i) => (
-              <Star key={i} className="size-3 fill-amber-500" />
+              <Star key={i} className="size-3 fill-slate-700" />
             ))}
           </div>
         </div>
       </div>
       <p className="mt-2 text-[11px] text-foreground/70 leading-snug">
-        “They moved like an internal team. Shipped our agent platform in eight
-        weeks.”
+        “We build AI-driven platforms and ship them fast. Eight weeks from
+        concept to production.”
       </p>
     </div>
   );

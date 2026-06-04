@@ -11,7 +11,7 @@ const PROJECTS = [
     sector: "B2B SaaS · AI",
     summary:
       "An agent runtime with tool-use, evals and an observability layer. 8-week MVP, 6-month build-out.",
-    accent: "from-violet-500 via-fuchsia-500 to-pink-500",
+    accent: "from-slate-700 via-slate-800 to-slate-900",
     metric: "8 weeks → MVP",
   },
   {
@@ -19,7 +19,7 @@ const PROJECTS = [
     sector: "Fintech · Web + Desktop",
     summary:
       "Real-time pricing, risk and order entry across web and Tauri desktop. Sub-50ms render budget.",
-    accent: "from-sky-500 via-indigo-500 to-violet-500",
+    accent: "from-gray-700 via-gray-800 to-gray-900",
     metric: "47ms p99 render",
   },
   {
@@ -27,7 +27,7 @@ const PROJECTS = [
     sector: "Supply chain · Mobile",
     summary:
       "Driver app, dispatcher console and the Kafka-backed pipeline that ties them together.",
-    accent: "from-emerald-500 via-teal-500 to-cyan-500",
+    accent: "from-zinc-700 via-zinc-800 to-zinc-900",
     metric: "120k drivers · live",
   },
   {
@@ -35,7 +35,7 @@ const PROJECTS = [
     sector: "Enterprise · RAG",
     summary:
       "Retrieval pipeline with hybrid search, reranking and human-in-the-loop evals on 12M docs.",
-    accent: "from-amber-500 via-orange-500 to-rose-500",
+    accent: "from-neutral-700 via-neutral-800 to-neutral-900",
     metric: "12M docs indexed",
   },
 ];

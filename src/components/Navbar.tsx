@@ -149,15 +149,13 @@ export default function Navbar() {
 
 function Logo() {
   return (
-    <span className="relative inline-flex items-center justify-center size-9 rounded-xl bg-gradient-to-br from-[#7a6bff] to-[#c084fc] text-white shadow-[0_4px_16px_-4px_rgba(122,107,255,0.6)]">
-      <svg viewBox="0 0 24 24" className="size-5" fill="none">
-        <path
-          d="M5 19V5l7 7-7 7Zm7-7 7-7v14l-7-7Z"
-          fill="currentColor"
-          opacity="0.95"
-        />
+    <span className="relative inline-flex items-center justify-center size-9 rounded-xl bg-gradient-to-br from-[#1a1a2e] to-[#16213e] text-white shadow-[0_4px_16px_-4px_rgba(15,23,42,0.5)]">
+      <svg viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+        <path d="M12 8a4 4 0 1 0 4 4" opacity="0.95" />
+        <path d="M12 4a8 8 0 1 0 8 8" opacity="0.95" />
+        <path d="M16 12a4 4 0 0 0-4-4" opacity="0.7" />
       </svg>
-      <span className="absolute -inset-1 rounded-2xl glow-ring opacity-60 -z-10 animate-spin-slow" />
+      <span className="absolute -inset-1 rounded-2xl glow-ring opacity-40 -z-10 animate-spin-slow" />
     </span>
   );
 }

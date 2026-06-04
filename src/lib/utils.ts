@@ -13,9 +13,9 @@ export const NAV_LINKS = [
 ];
 
 export const SITE = {
-  name: "Northwave",
+  name: "Ashara Technowave",
   tagline: "Engineering studio",
-  email: "hello@northwave.studio",
-  phone: "+1 (415) 555-0142",
-  location: "Remote · San Francisco · Berlin · Bengaluru",
+  email: "hello@asharatechnowave.com",
+  phone: "+91 96806 05583",
+  location: "Remote · New Delhi · Bengaluru · Jaipur",
 };

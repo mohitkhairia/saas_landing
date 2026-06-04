@@ -5,11 +5,11 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
 
 const BUDGETS = [
-  "< $25k",
-  "$25k – $75k",
-  "$75k – $200k",
-  "$200k – $500k",
-  "$500k+",
+  "< ₹25k",
+  "₹25k – ₹75k",
+  "₹75k – ₹200k",
+  "₹200k – ₹500k",
+  "₹500k+",
 ];
 
 const SERVICES = [
@@ -124,7 +124,7 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
                 onClick={() => toggle(s)}
                 className={`rounded-full border px-3 py-1.5 text-xs font-medium transition ${
                   active
-                    ? "bg-accent text-white border-accent shadow-[0_4px_12px_-4px_rgba(109,93,252,0.5)]"
+                    ? "bg-accent text-white border-accent shadow-[0_4px_12px_-4px_rgba(26,26,46,0.4)]"
                     : "bg-white text-foreground/70 border-border hover:bg-surface-2"
                 }`}
               >
@@ -203,7 +203,7 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
             <div className="text-sm">
               <p className="font-semibold">We couldn&apos;t send that.</p>
               <p className="text-red-700/80">
-                {errorMsg || "Try again or email hello@northwave.studio directly."}
+                {errorMsg || "Try again or email hello@asharatechnowave.com directly."}
               </p>
             </div>
           </motion.div>

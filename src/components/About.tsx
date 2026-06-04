@@ -5,10 +5,10 @@ import { Users, Code2, GitBranch, Globe } from "lucide-react";
 import { SectionHeader } from "./Services";
 
 const STATS = [
-  { value: "12+", label: "senior engineers" },
+  { value: "7+", label: "senior engineers" },
   { value: "40+", label: "products shipped" },
   { value: "9", label: "years in production" },
-  { value: "4", label: "continents covered" },
+  { value: "3", label: "cities covered" },
 ];
 
 const PILLARS = [
@@ -34,7 +34,7 @@ const PILLARS = [
     icon: Globe,
     title: "Built across timezones",
     body:
-      "We work in overlapping shifts across SF, Berlin and Bengaluru — so progress doesn't sleep when you do.",
+      "We work in overlapping shifts across New Delhi, Bengaluru and Jaipur — so progress doesn't sleep when you do.",
   },
 ];
 
@@ -53,7 +53,7 @@ export default function About() {
                   freelancer roster.
                 </>
               }
-              description="Northwave is a distributed engineering studio of senior developers across web, mobile, AI, infrastructure and design. We embed with your team and ship like one of your own."
+              description="Ashara Technowave is a distributed engineering studio of senior developers across web, mobile, AI, infrastructure and design. We embed with your team and ship like one of your own."
             />
 
             <div className="mt-10 grid grid-cols-2 gap-6">
@@ -107,12 +107,13 @@ export default function About() {
 
 function TeamStrip() {
   const members = [
-    { name: "Aarav K.", role: "Principal Engineer · AI Platform", color: "from-violet-500 to-fuchsia-500" },
-    { name: "Sara L.", role: "Staff Frontend · Design Systems", color: "from-pink-500 to-rose-500" },
-    { name: "Diego M.", role: "Staff Backend · Distributed Systems", color: "from-sky-500 to-indigo-500" },
-    { name: "Mira S.", role: "Lead DevOps · SRE", color: "from-emerald-500 to-teal-500" },
-    { name: "Yusuf O.", role: "Mobile Engineer · iOS / Android", color: "from-amber-500 to-orange-500" },
-    { name: "Hana T.", role: "ML Engineer · Fine-tuning & RAG", color: "from-cyan-500 to-blue-500" },
+    { name: "Mohit K.", role: "Principal Engineer · AI & Platform Architecture", color: "from-slate-700 to-slate-900" },
+    { name: "Arun U.", role: "Staff Frontend Engineer · Full-Stack", color: "from-gray-700 to-gray-900" },
+    { name: "Hemant S.", role: "Staff Backend Engineer · Distributed Systems", color: "from-zinc-700 to-zinc-900" },
+    { name: "Priyanshi S.", role: "Data Analyst · Insights & Analytics", color: "from-neutral-700 to-neutral-900" },
+    { name: "Sujal G.", role: "Mobile Engineer · iOS & Android", color: "from-stone-700 to-stone-900" },
+    { name: "Pushpendra S.", role: "Research & Operations", color: "from-slate-600 to-slate-800" },
+    { name: "Gaurav Y.", role: "Business Analyst · Strategy & Marketing", color: "from-gray-600 to-gray-800" },
   ];
 
   return (
@@ -143,7 +144,7 @@ function TeamStrip() {
             </span>
           ))}
           <span className="size-10 rounded-full ring-4 ring-white bg-foreground text-white grid place-items-center text-xs font-semibold">
-            +7
+            +5
           </span>
         </div>
       </div>

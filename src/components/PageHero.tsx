@@ -16,8 +16,8 @@ export default function PageHero({
       <div className="absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-radial-fade" />
         <div className="absolute inset-0 bg-grid [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,black,transparent)]" />
-        <div className="absolute -top-20 -left-20 size-[420px] rounded-full bg-violet-300/30 blur-3xl animate-blob" />
-        <div className="absolute -top-10 -right-20 size-[380px] rounded-full bg-pink-300/30 blur-3xl animate-blob [animation-delay:-5s]" />
+        <div className="absolute -top-20 -left-20 size-[420px] rounded-full bg-slate-400/20 blur-3xl animate-blob" />
+        <div className="absolute -top-10 -right-20 size-[380px] rounded-full bg-gray-300/20 blur-3xl animate-blob [animation-delay:-5s]" />
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

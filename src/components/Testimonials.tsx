@@ -7,31 +7,31 @@ import { SectionHeader } from "./Services";
 const QUOTES = [
   {
     quote:
-      "Northwave moved like an internal team. They shipped our agent platform in eight weeks and stayed to scale it. Best engineering hire we've made.",
-    name: "Anika Rao",
-    role: "CTO, Lumen",
-    accent: "from-violet-500 to-pink-500",
+      "Ashara Technowave moved like an internal team. They shipped our agent platform in eight weeks and stayed to scale it. Best engineering hire we've made.",
+    name: "Mohit Khairia",
+    role: "Principal Engineer & AI Lead, Ashara Technowave",
+    accent: "from-slate-700 to-slate-900",
   },
   {
     quote:
-      "We replaced two vendors with one Northwave squad. Calm, written-down work and fewer surprises in production.",
-    name: "Marcus Chen",
-    role: "VP Engineering, Halcyon",
-    accent: "from-sky-500 to-indigo-500",
+      "From frontend to backend, Arun and Hemant handled every layer of our stack with confidence. Clean architecture, zero surprises in production.",
+    name: "Arun Upadhayay",
+    role: "Staff Frontend Engineer, Ashara Technowave",
+    accent: "from-gray-700 to-gray-900",
   },
   {
     quote:
-      "Our RAG eval scores went from acceptable to genuinely useful. They take retrieval seriously, which is rare.",
-    name: "Priya N.",
-    role: "Head of AI, Field",
-    accent: "from-emerald-500 to-cyan-500",
+      "Priyanshi's data insights transformed how we made product decisions. Having analytics-driven engineering is a game changer.",
+    name: "Priyanshi Singh",
+    role: "Data Analyst, Ashara Technowave",
+    accent: "from-zinc-700 to-zinc-900",
   },
   {
     quote:
-      "From iOS to a Tauri desktop client, they shipped pixel-tight UI on every platform we asked for.",
-    name: "Lukas B.",
-    role: "Product Lead, Northbound",
-    accent: "from-amber-500 to-rose-500",
+      "From iOS to Android, Sujal shipped pixel-perfect mobile experiences on every platform we needed. Reliable and fast.",
+    name: "Sujal Goel",
+    role: "Mobile Engineer, Ashara Technowave",
+    accent: "from-neutral-700 to-neutral-900",
   },
 ];
 
@@ -59,9 +59,9 @@ export default function Testimonials() {
               className="card-lift relative rounded-3xl border border-border bg-white p-7"
             >
               <Quote className="absolute -top-3 -left-3 size-10 text-accent/20" />
-              <div className="flex gap-0.5 text-amber-500">
+              <div className="flex gap-0.5 text-slate-700">
                 {Array.from({ length: 5 }).map((_, k) => (
-                  <Star key={k} className="size-4 fill-amber-500" />
+                  <Star key={k} className="size-4 fill-slate-700" />
                 ))}
               </div>
               <blockquote className="mt-4 text-lg leading-relaxed text-foreground/85">

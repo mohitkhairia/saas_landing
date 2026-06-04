@@ -70,7 +70,7 @@ export default function Process() {
           <div className="absolute left-6 lg:left-1/2 top-0 bottom-0 w-px bg-border" />
           <motion.div
             style={{ height: lineHeight }}
-            className="absolute left-6 lg:left-1/2 top-0 w-px bg-gradient-to-b from-accent to-fuchsia-500"
+            className="absolute left-6 lg:left-1/2 top-0 w-px bg-gradient-to-b from-slate-800 to-slate-500"
           />
 
           <ul className="space-y-12">
@@ -100,7 +100,7 @@ function Step({
       className="relative grid lg:grid-cols-2 gap-6 lg:gap-12"
     >
       {/* Node */}
-      <span className="absolute left-6 lg:left-1/2 -translate-x-1/2 top-2 size-4 rounded-full bg-white border-2 border-accent shadow-[0_0_0_6px_rgba(109,93,252,0.12)]" />
+      <span className="absolute left-6 lg:left-1/2 -translate-x-1/2 top-2 size-4 rounded-full bg-white border-2 border-slate-800 shadow-[0_0_0_6px_rgba(26,26,46,0.1)]" />
 
       <div
         className={`pl-14 lg:pl-0 ${

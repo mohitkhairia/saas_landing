@@ -24,7 +24,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Northwave Studio — Engineering teams that ship enterprise software",
+  title: "Ashara Technowave — Engineering teams that ship enterprise software",
   description:
     "Senior engineers building full-stack web apps, AI agents, RAG pipelines, mobile, desktop, extensions, and DevOps for ambitious teams.",
   keywords: [
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     "mobile app development",
   ],
   openGraph: {
-    title: "Northwave Studio",
+    title: "Ashara Technowave",
     description:
       "Senior engineers building full-stack web, AI, mobile, desktop, and DevOps systems.",
     type: "website",

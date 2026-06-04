@@ -10,9 +10,11 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid lg:grid-cols-12 gap-10">
         <div className="lg:col-span-5">
           <Link href="/" className="flex items-center gap-2">
-            <span className="size-9 rounded-xl bg-gradient-to-br from-[#7a6bff] to-[#c084fc] grid place-items-center text-white">
-              <svg viewBox="0 0 24 24" className="size-5" fill="currentColor">
-                <path d="M5 19V5l7 7-7 7Zm7-7 7-7v14l-7-7Z" />
+            <span className="size-9 rounded-xl bg-gradient-to-br from-[#1a1a2e] to-[#16213e] grid place-items-center text-white">
+              <svg viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                <path d="M12 8a4 4 0 1 0 4 4" />
+                <path d="M12 4a8 8 0 1 0 8 8" />
+                <path d="M16 12a4 4 0 0 0-4-4" opacity="0.7" />
               </svg>
             </span>
             <span className="font-display text-lg font-semibold tracking-tight">
@@ -21,9 +23,9 @@ export default function Footer() {
             </span>
           </Link>
           <p className="mt-4 text-sm text-foreground/70 max-w-md leading-relaxed">
-            A senior engineering studio. We build full-stack products, AI
-            systems, mobile, desktop, browser extensions and the DevOps that
-            ships them.
+            Ashara Technowave is a senior engineering studio. We build
+            full-stack products, AI systems, mobile apps, data analytics
+            platforms and the infrastructure that ships them.
           </p>
           <div className="mt-6 flex items-center gap-2">
             {[

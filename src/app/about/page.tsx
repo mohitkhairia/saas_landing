@@ -6,7 +6,7 @@ import CTA from "@/components/CTA";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
-  title: "About — Northwave Studio",
+  title: "About — Ashara Technowave",
   description:
     "A distributed engineering studio of senior developers. Meet the team that ships full-stack web, AI, mobile, desktop and DevOps for ambitious clients.",
 };

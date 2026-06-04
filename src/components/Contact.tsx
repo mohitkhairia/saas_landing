@@ -10,8 +10,8 @@ export default function Contact() {
     <section id="contact" className="relative py-24 lg:py-32 overflow-hidden">
       <div className="absolute inset-0 -z-10">
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-border to-transparent" />
-        <div className="absolute -top-40 left-1/4 size-[480px] rounded-full bg-violet-300/20 blur-3xl animate-blob" />
-        <div className="absolute -bottom-40 right-1/4 size-[480px] rounded-full bg-pink-300/20 blur-3xl animate-blob [animation-delay:-5s]" />
+        <div className="absolute -top-40 left-1/4 size-[480px] rounded-full bg-slate-400/15 blur-3xl animate-blob" />
+        <div className="absolute -bottom-40 right-1/4 size-[480px] rounded-full bg-gray-300/15 blur-3xl animate-blob [animation-delay:-5s]" />
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">

@@ -13,12 +13,12 @@ export default function CTA() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="relative overflow-hidden rounded-[32px] p-10 sm:p-14 lg:p-20 text-white bg-gradient-to-br from-[#3a2bd5] via-[#6d5dfc] to-[#c084fc]"
+          className="relative overflow-hidden rounded-[32px] p-10 sm:p-14 lg:p-20 text-white bg-gradient-to-br from-[#0f172a] via-[#1a1a2e] to-[#1e293b]"
         >
           <div className="absolute inset-0 bg-noise opacity-30 mix-blend-overlay" />
           <div className="absolute inset-0 bg-grid opacity-10" />
-          <div className="absolute -top-40 -right-40 size-[420px] rounded-full bg-pink-400/40 blur-3xl animate-blob" />
-          <div className="absolute -bottom-40 -left-40 size-[420px] rounded-full bg-sky-400/30 blur-3xl animate-blob [animation-delay:-6s]" />
+          <div className="absolute -top-40 -right-40 size-[420px] rounded-full bg-slate-500/20 blur-3xl animate-blob" />
+          <div className="absolute -bottom-40 -left-40 size-[420px] rounded-full bg-gray-500/15 blur-3xl animate-blob [animation-delay:-6s]" />
 
           <div className="relative max-w-2xl">
             <p className="text-xs uppercase tracking-[0.25em] text-white/70">
